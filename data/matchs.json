@@ -429,9 +429,10 @@
       "j": 8,
       "domicile": "CHEVILLON STADE 3",
       "exterieur": "MONTIER EN DER US 2",
-      "date": "2026-12-06T14:30:00+01:00",
+      "date": "2027-02-28T14:30:00+01:00",
       "lieu": "STADE RENE ROLLIN",
-      "fiche": "https://epreuves.fff.fr/competition/match/55973908-st-chevillon-u-s-montier-en-der/match"
+      "fiche": "https://epreuves.fff.fr/competition/match/55973908-st-chevillon-u-s-montier-en-der/match",
+      "reporte": true
     },
     {
       "uid": "55853915",
@@ -519,9 +520,10 @@
       "j": 10,
       "domicile": "VOILLECOMTE US",
       "exterieur": "MONTIER EN DER US 2",
-      "date": "2026-11-22T14:30:00+01:00",
+      "date": "2026-12-13T14:30:00+01:00",
       "lieu": "STADE MUNICIPAL",
-      "fiche": "https://epreuves.fff.fr/competition/match/55853917-u-s-de-voillecomte-u-s-montier-en-der/match"
+      "fiche": "https://epreuves.fff.fr/competition/match/55853917-u-s-de-voillecomte-u-s-montier-en-der/match",
+      "reporte": true
     },
     {
       "uid": "55973913",
@@ -600,7 +602,7 @@
       "j": 12,
       "domicile": "VAUX SUR BLAISE USIB 3",
       "exterieur": "VOILLECOMTE US",
-      "date": "2027-02-21T13:00:00+01:00",
+      "date": "2027-02-21T12:30:00+01:00",
       "lieu": "STADE ROBERT LUTERS 2",
       "fiche": "https://epreuves.fff.fr/competition/match/55853933-u-s-intercommunale-de-la-blaise-u-s-de-voillecomte/match"
     },
